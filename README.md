@@ -73,6 +73,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0051-n-queens](https://github.com/Tridev999/leetcodePractice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Tridev999/leetcodePractice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Tridev999/leetcodePractice/tree/master/0055-jump-game) |
+| [0066-plus-one](https://github.com/Tridev999/leetcodePractice/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Tridev999/leetcodePractice/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Tridev999/leetcodePractice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Tridev999/leetcodePractice/tree/master/0078-subsets) |
@@ -485,6 +486,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0002-add-two-numbers](https://github.com/Tridev999/leetcodePractice/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Tridev999/leetcodePractice/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Tridev999/leetcodePractice/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/Tridev999/leetcodePractice/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Tridev999/leetcodePractice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Tridev999/leetcodePractice/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/Tridev999/leetcodePractice/tree/master/0412-fizz-buzz) |
