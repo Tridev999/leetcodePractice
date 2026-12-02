@@ -1,14 +1,15 @@
 class Solution {
 public:
     vector<int> findDuplicates(vector<int>& nums) {
-        unordered_map<int,int> mpp;
+        int n = nums.size();
         vector<int> ans;
-        for(auto x:nums){
-            mpp[x]++;
-        }
-        for(const auto&[key,val]:mpp){
-            if(val>1){
-                ans.push_back(key);
+        for(int i=0;i<n;i++){
+            int idx = abs(nums[i])-1;
+            if(nums[idx]<0){
+                ans.push_back(abs(nums[i]));
+            }
+            else{
+                nums[idx] = -nums[idx];
             }
         }
         return ans;
