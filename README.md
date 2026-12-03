@@ -11,6 +11,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0020-valid-parentheses](https://github.com/Tridev999/leetcodePractice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Tridev999/leetcodePractice/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Tridev999/leetcodePractice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Tridev999/leetcodePractice/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Tridev999/leetcodePractice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Tridev999/leetcodePractice/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Tridev999/leetcodePractice/tree/master/0205-isomorphic-strings) |
@@ -71,6 +72,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0046-permutations](https://github.com/Tridev999/leetcodePractice/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Tridev999/leetcodePractice/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Tridev999/leetcodePractice/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Tridev999/leetcodePractice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Tridev999/leetcodePractice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Tridev999/leetcodePractice/tree/master/0055-jump-game) |
@@ -194,6 +196,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tridev999/leetcodePractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Tridev999/leetcodePractice/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/Tridev999/leetcodePractice/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Tridev999/leetcodePractice/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Tridev999/leetcodePractice/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Tridev999/leetcodePractice/tree/master/0141-linked-list-cycle) |
@@ -422,6 +425,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Tridev999/leetcodePractice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Tridev999/leetcodePractice/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/Tridev999/leetcodePractice/tree/master/0147-insertion-sort-list) |
 | [0169-majority-element](https://github.com/Tridev999/leetcodePractice/tree/master/0169-majority-element) |
