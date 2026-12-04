@@ -104,6 +104,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0628-maximum-product-of-three-numbers](https://github.com/Tridev999/leetcodePractice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Tridev999/leetcodePractice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Tridev999/leetcodePractice/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/Tridev999/leetcodePractice/tree/master/0724-find-pivot-index) |
 | [0990-satisfiability-of-equality-equations](https://github.com/Tridev999/leetcodePractice/tree/master/0990-satisfiability-of-equality-equations) |
 | [0997-find-the-town-judge](https://github.com/Tridev999/leetcodePractice/tree/master/0997-find-the-town-judge) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -623,6 +624,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Tridev999/leetcodePractice/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/Tridev999/leetcodePractice/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/Tridev999/leetcodePractice/tree/master/0724-find-pivot-index) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tridev999/leetcodePractice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2574-left-and-right-sum-differences](https://github.com/Tridev999/leetcodePractice/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Tridev999/leetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
