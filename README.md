@@ -44,6 +44,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Tridev999/leetcodePractice/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Tridev999/leetcodePractice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Tridev999/leetcodePractice/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Tridev999/leetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Tridev999/leetcodePractice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -568,6 +569,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [2149-rearrange-array-elements-by-sign](https://github.com/Tridev999/leetcodePractice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/Tridev999/leetcodePractice/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3794-reverse-string-prefix](https://github.com/Tridev999/leetcodePractice/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Tridev999/leetcodePractice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Graph Theory
 |  |
 | ------- |
