@@ -87,6 +87,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tridev999/leetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Tridev999/leetcodePractice/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/Tridev999/leetcodePractice/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Tridev999/leetcodePractice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Tridev999/leetcodePractice/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tridev999/leetcodePractice/tree/master/0209-minimum-size-subarray-sum) |
@@ -179,6 +180,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | ------- |
 | [0078-subsets](https://github.com/Tridev999/leetcodePractice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/Tridev999/leetcodePractice/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Tridev999/leetcodePractice/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/Tridev999/leetcodePractice/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/Tridev999/leetcodePractice/tree/master/0287-find-the-duplicate-number) |
