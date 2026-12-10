@@ -11,7 +11,7 @@ public:
             if(mpp.find(x[0])!=mpp.end()){
                 nums[mpp[x[0]]] = x[1];
                 mpp[x[1]] = mpp[x[0]];
-                
+                mpp.erase(x[0]);
             }
         }
         return nums;
