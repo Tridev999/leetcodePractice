@@ -1,16 +1,15 @@
 class Solution {
 public:
     int maxScore(vector<int>& cardPoints, int k) {
+        int sum = 0;
         int n = cardPoints.size();
-        int max1 = 0;
-        int isum = 0;
         for(int i=0;i<k;i++){
-            isum+=cardPoints[i];
+            sum+=cardPoints[i];
         }
-        max1 = isum;
+        int max1 = sum;
         for(int i=0;i<k;i++){
-                isum = isum - cardPoints[k-i-1] + cardPoints[n-1-i];
-                max1 = max(max1,isum);
+            sum=sum-cardPoints[k-i-1]+cardPoints[n-i-1];
+            max1 = max(sum,max1);
         }
         return max1;
     }
