@@ -8,9 +8,9 @@ public:
         int n = nums.size();
         for(int i=0;i<n;i++){
             psum+=nums[i];
-            int rem = ((psum%k)+k)%k;
+            int rem = psum%k;
             if(mpp.find(rem)!=mpp.end()){
-                if(i-mpp[rem]>=2){
+                if(i-mpp[rem]>=2){   //store the first idx without fail to check with the curretn one
                     return true;
                 }
             }
