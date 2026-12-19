@@ -1,15 +1,18 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int d=0;
-        int max1=0;
-        for(int i=0;i<s.size();i++){
+        int max1 = 0;
+        string ans = "";
+        int n = s.size();
+        for(int i=0;i<n;i++){
             if(s[i]=='('){
-                d++;
+                ans+=s[i];
             }
             else if(s[i]==')'){
-                max1=max(max1,d);
-                d--;
+                if(ans.size()>max1){
+                    max1 = ans.size();
+                }
+                ans.pop_back();
             }
         }
         return max1;
