@@ -1,22 +1,25 @@
 class Solution {
 public:
     string removeOuterParentheses(string s) {
+        int n = s.size();
+        string ans = "";
         stack<char> st;
-        string str = "";
-        for(auto c:s){
-            if(c=='('){
-                if(!st.empty()){
-                    str+=c;
+        for(int i=0;i<n;i++){
+            if(s[i]=='('){
+                if(!st.empty()){ //most important case useful for nested pairs
+                    ans = ans+s[i]; 
                 }
-                st.push(c);
+                st.push(s[i]);
             }
-            else{
-                st.pop();
+            else if(s[i]==')'){
                 if(!st.empty()){
-                     str+=')';
-                }
+                    st.pop(); //pop it and check it
+                    if(!st.empty()){
+                        ans = ans+s[i];
+                    }
                 }
             }
-        return str;
         }
+        return ans;
+    }
 };
