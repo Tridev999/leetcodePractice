@@ -17,6 +17,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0205-isomorphic-strings](https://github.com/Tridev999/leetcodePractice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Tridev999/leetcodePractice/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Tridev999/leetcodePractice/tree/master/0257-binary-tree-paths) |
+| [0316-remove-duplicate-letters](https://github.com/Tridev999/leetcodePractice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Tridev999/leetcodePractice/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/Tridev999/leetcodePractice/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/Tridev999/leetcodePractice/tree/master/0657-robot-return-to-origin) |
@@ -61,6 +62,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0144-binary-tree-preorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/Tridev999/leetcodePractice/tree/master/0173-binary-search-tree-iterator) |
+| [0316-remove-duplicate-letters](https://github.com/Tridev999/leetcodePractice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Tridev999/leetcodePractice/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Tridev999/leetcodePractice/tree/master/0496-next-greater-element-i) |
@@ -531,6 +533,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 ## Monotonic Stack
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/Tridev999/leetcodePractice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Tridev999/leetcodePractice/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Tridev999/leetcodePractice/tree/master/0496-next-greater-element-i) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -667,6 +670,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | ------- |
 | [0055-jump-game](https://github.com/Tridev999/leetcodePractice/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0316-remove-duplicate-letters](https://github.com/Tridev999/leetcodePractice/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/Tridev999/leetcodePractice/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Tridev999/leetcodePractice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Tridev999/leetcodePractice/tree/master/1081-smallest-subsequence-of-distinct-characters) |
