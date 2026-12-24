@@ -1,9 +1,9 @@
 class Solution {
 public:
     string smallestSubsequence(string s) {
-        stack<char> st;
         int n = s.size();
-        unordered_map<int,int> mpp;
+        stack<int> st;
+        unordered_map<char,int> mpp;
         unordered_map<char,int> vis;
         for(auto x:s){
             mpp[x]++;
@@ -14,11 +14,11 @@ public:
                 continue;
             }
             while(!st.empty() && st.top()>s[i] && mpp[st.top()]>0){
-                vis[st.top()] = 0;
+                vis[st.top()]=0;
                 st.pop();
             }
             st.push(s[i]);
-            vis[s[i]] = 1;
+            vis[s[i]]=1;
         }
         string ans = "";
         while(!st.empty()){
