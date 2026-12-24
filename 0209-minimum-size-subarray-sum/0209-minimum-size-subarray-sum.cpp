@@ -8,6 +8,9 @@ public:
         int max1 = INT_MAX;
         while(r<n){
             sum+=nums[r];
+            // if(sum==target){
+            //     max1 = max(max1,r-l+1);
+            // }
             while(sum>=target){
                 max1 = min(max1,r-l+1);
                 sum-=nums[l];
