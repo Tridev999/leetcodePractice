@@ -2,27 +2,24 @@ class Solution {
 public:
     int countCompleteSubarrays(vector<int>& nums) {
         int n = nums.size();
-        int left = 0;
-        int right = 0;
-        int ans = 0;
-        set<int> st;
-        unordered_map<int,int> vis;
-        for(auto x:nums){
-            st.insert(x);
-        }
+        int cnt = 0;
+        int l = 0;
+        int r = 0;
+        set<int> st(nums.begin(),nums.end());
         int distinct = st.size();
-        while(right<n){
-            vis[nums[right]]++;
-            while(vis.size() == distinct){
-                ans+=n-right;
-                vis[nums[left]]--;
-                if(vis[nums[left]]==0){
-                    vis.erase(nums[left]);
+        unordered_map<int,int> mpp;
+        while(r<n){
+            mpp[nums[r]]++;
+            while(mpp.size()==distinct){
+                cnt+=n-r;
+                mpp[nums[l]]--;
+                if(mpp[nums[l]]==0){
+                    mpp.erase(nums[l]);
                 }
-                left++;
+                l++;
             }
-            right++;
+            r++;
         }
-        return ans;
+        return cnt;
     }
 };
