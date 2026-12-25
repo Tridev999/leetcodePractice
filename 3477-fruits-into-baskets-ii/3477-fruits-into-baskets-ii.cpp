@@ -8,15 +8,11 @@ public:
             for(int j=0;j<n;j++){
                 if(baskets[j]>=fruits[i] && vis[j]!=1){
                     vis[j]=1;
+                    cnt++;
                     break;
                 }
             }
         }
-        for(auto x:vis){
-            if(x==0){
-                cnt++;
-            }
-        }
-        return cnt;
+        return n-cnt;
     }
 };
