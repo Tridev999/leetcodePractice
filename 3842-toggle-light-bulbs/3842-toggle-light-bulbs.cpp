@@ -1,19 +1,21 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        map<int,int> mpp;
+        vector<int> vec(101,0);
         int n = bulbs.size();
         vector<int> ans;
         for(int i=0;i<n;i++){
-            if(mpp.find(bulbs[i])!=mpp.end()){
-                mpp.erase(bulbs[i]);
+            if(vec[bulbs[i]]!=0){
+                vec[bulbs[i]]=0;
             }
             else{
-                mpp[bulbs[i]]=1;
+                vec[bulbs[i]]=1;
             }
         }
-        for(const auto&[key,val]:mpp){
-            ans.push_back(key);
+        for(int i=0;i<=100;i++){
+            if(vec[i]==1){
+                ans.push_back(i);
+            }
         }
         return ans;
     }
