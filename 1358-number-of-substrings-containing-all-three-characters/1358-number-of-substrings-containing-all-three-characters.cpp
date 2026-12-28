@@ -1,23 +1,21 @@
 class Solution {
 public:
     int numberOfSubstrings(string s) {
+        int distinct = 3;
         int n = s.size();
         unordered_map<char,int> mpp;
-        int distinct = 3;
         int cnt = 0;
-        int r = 0;
-        int l = 0;
-        while(r<n){
-            mpp[s[r]]++;
+        int left = 0;
+        for(int i=0;i<n;i++){
+            mpp[s[i]]++;
             while(mpp.size()==distinct){
-                cnt+=n-r;
-                mpp[s[l]]--;
-                if(mpp[s[l]]==0){
-                    mpp.erase(s[l]);
+                cnt+=n-i;
+                mpp[s[left]]--;
+                if(mpp[s[left]]==0){
+                    mpp.erase(s[left]);
                 }
-                l++;
+                left++;
             }
-            r++;
         }
         return cnt;
     }
