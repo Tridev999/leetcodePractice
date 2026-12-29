@@ -133,6 +133,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0974-subarray-sums-divisible-by-k](https://github.com/Tridev999/leetcodePractice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0990-satisfiability-of-equality-equations](https://github.com/Tridev999/leetcodePractice/tree/master/0990-satisfiability-of-equality-equations) |
 | [0997-find-the-town-judge](https://github.com/Tridev999/leetcodePractice/tree/master/0997-find-the-town-judge) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tridev999/leetcodePractice/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Tridev999/leetcodePractice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Tridev999/leetcodePractice/tree/master/1019-next-greater-node-in-linked-list) |
 | [1046-last-stone-weight](https://github.com/Tridev999/leetcodePractice/tree/master/1046-last-stone-weight) |
@@ -440,6 +441,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0287-find-the-duplicate-number](https://github.com/Tridev999/leetcodePractice/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/Tridev999/leetcodePractice/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Tridev999/leetcodePractice/tree/master/0713-subarray-product-less-than-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tridev999/leetcodePractice/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tridev999/leetcodePractice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Tridev999/leetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/Tridev999/leetcodePractice/tree/master/3477-fruits-into-baskets-ii) |
@@ -541,6 +543,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0713-subarray-product-less-than-k](https://github.com/Tridev999/leetcodePractice/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Tridev999/leetcodePractice/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Tridev999/leetcodePractice/tree/master/0930-binary-subarrays-with-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tridev999/leetcodePractice/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Tridev999/leetcodePractice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Tridev999/leetcodePractice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Tridev999/leetcodePractice/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -719,6 +722,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0724-find-pivot-index](https://github.com/Tridev999/leetcodePractice/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Tridev999/leetcodePractice/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Tridev999/leetcodePractice/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/Tridev999/leetcodePractice/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Tridev999/leetcodePractice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Tridev999/leetcodePractice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2574-left-and-right-sum-differences](https://github.com/Tridev999/leetcodePractice/tree/master/2574-left-and-right-sum-differences) |
