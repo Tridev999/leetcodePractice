@@ -3,19 +3,19 @@ public:
     int longestOnes(vector<int>& nums, int k) {
         int n = nums.size();
         int r = 0;
-        int sum = 0;
-        int max1 = 0;
         int l = 0;
-        while(r<n){
+        int zeros = 0;
+        int max1 = 0;
+        while(r < n){
             if(nums[r]==0){
-                sum++;
+                zeros++;
             }
-            if(sum<=k){
-                max1 = max(max1,r-l+1);
+            if(k>=zeros){
+                max1 = max(r-l+1,max1);
             }
-            while(sum>k){
+            while(zeros>k){
                 if(nums[l]==0){
-                    sum--;
+                    zeros--;
                 }
                 l++;
             }
