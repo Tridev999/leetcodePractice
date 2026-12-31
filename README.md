@@ -614,6 +614,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [2769-find-the-maximum-achievable-number](https://github.com/Tridev999/leetcodePractice/tree/master/2769-find-the-maximum-achievable-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Tridev999/leetcodePractice/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2965-find-missing-and-repeated-values](https://github.com/Tridev999/leetcodePractice/tree/master/2965-find-missing-and-repeated-values) |
+| [3099-harshad-number](https://github.com/Tridev999/leetcodePractice/tree/master/3099-harshad-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Tridev999/leetcodePractice/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3360-stone-removal-game](https://github.com/Tridev999/leetcodePractice/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Tridev999/leetcodePractice/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
