@@ -105,6 +105,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/Tridev999/leetcodePractice/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Tridev999/leetcodePractice/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/Tridev999/leetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Tridev999/leetcodePractice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Tridev999/leetcodePractice/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Tridev999/leetcodePractice/tree/master/0209-minimum-size-subarray-sum) |
@@ -234,6 +235,7 @@ This repo is about solving DSA pattern wise from top platforms (From basics to A
 | [0055-jump-game](https://github.com/Tridev999/leetcodePractice/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tridev999/leetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Tridev999/leetcodePractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/Tridev999/leetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Tridev999/leetcodePractice/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Hash Table
 |  |
